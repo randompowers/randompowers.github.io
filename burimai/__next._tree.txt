@@ -1,0 +1,4 @@
+:HL["/burimai/_next/static/chunks/3yvbh89er8ui1.css","style"]
+:HL["/burimai/fonts/grenze-gotisch-latin.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"-ZmGKzY9V9OBtVVozdCFS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
